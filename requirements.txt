@@ -1,0 +1,7 @@
+atproto
+feedparser
+python-dotenv
+schedule
+requests
+beautifulsoup4
+google-generativeai
